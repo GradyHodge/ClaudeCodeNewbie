@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills — Galvanize Designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .skills-category {
+      margin-bottom: 3rem;
+    }
+    .skills-category h3 {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+    }
+    .skill-pill {
+      border: 1px solid var(--accent);
+      color: var(--text);
+      padding: 0.5rem 1rem;
+      font-size: 0.9rem;
+      text-align: center;
+      border-radius: 999px;
+    }
+    @media (max-width: 768px) {
+      .skills-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="nav-brand">Galvanize Designs</a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html" class="active">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <h2 style="margin-bottom:2.5rem">Skills &amp; Tools</h2>
+
+      <div class="skills-category">
+        <h3>Design Tools</h3>
+        <div class="skills-grid">
+          <span class="skill-pill">Figma</span>
+          <span class="skill-pill">Photoshop</span>
+          <span class="skill-pill">Illustrator</span>
+          <span class="skill-pill">Canva</span>
+          <span class="skill-pill">InDesign</span>
+          <span class="skill-pill">Sketch</span>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <h3>Design Skills</h3>
+        <div class="skills-grid">
+          <span class="skill-pill">Typography</span>
+          <span class="skill-pill">Color Theory</span>
+          <span class="skill-pill">Brand Identity</span>
+          <span class="skill-pill">UI / UX</span>
+          <span class="skill-pill">Layout Design</span>
+          <span class="skill-pill">Iconography</span>
+        </div>
+      </div>
+
+      <div class="skills-category">
+        <h3>Soft Skills</h3>
+        <div class="skills-grid">
+          <span class="skill-pill">Communication</span>
+          <span class="skill-pill">Collaboration</span>
+          <span class="skill-pill">Problem Solving</span>
+          <span class="skill-pill">Time Management</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Galvanize Designs. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
