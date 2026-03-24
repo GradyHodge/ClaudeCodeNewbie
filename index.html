@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Galvanize Designs</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <style>
@@ -32,12 +33,15 @@
       color: var(--text-muted);
       margin-bottom: 2.5rem;
     }
+    @media (max-width: 768px) {
+      .hero { min-height: calc(100vh - 110px); }
+    }
   </style>
 </head>
 <body>
 
   <nav aria-label="Main navigation">
-    <a href="index.html" class="nav-brand active">Galvanize Designs</a>
+    <a href="index.html" class="nav-brand">Galvanize Designs</a>
     <ul class="nav-links">
       <li><a href="about.html">About</a></li>
       <li><a href="skills.html">Skills</a></li>
