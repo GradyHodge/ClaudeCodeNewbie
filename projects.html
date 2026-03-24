@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Galvanize Designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+    .project-card.coming-soon {
+      border-style: dashed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 200px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+    }
+    .project-img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: var(--border);
+    }
+    .project-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .project-body {
+      padding: 1.25rem;
+    }
+    .project-body h3 {
+      margin-bottom: 0.4rem;
+    }
+    .project-body p {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .projects-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="nav-brand">Galvanize Designs</a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <h2 style="margin-bottom:2.5rem">Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <!-- Replace img-placeholder with: <img src="images/project-1.jpg" alt="Project One preview"> -->
+          <div class="project-img img-placeholder"></div>
+          <div class="project-body">
+            <h3>Project One</h3>
+            <p>Short description of this project and what it involved.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img img-placeholder"></div>
+          <div class="project-body">
+            <h3>Project Two</h3>
+            <p>Short description of this project and what it involved.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img img-placeholder"></div>
+          <div class="project-body">
+            <h3>Project Three</h3>
+            <p>Short description of this project and what it involved.</p>
+          </div>
+        </div>
+
+        <div class="project-card coming-soon">
+          More coming soon&hellip;
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Galvanize Designs. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
