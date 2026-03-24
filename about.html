@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Galvanize Designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Inter:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .about-grid {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .about-photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+    .about-photo .img-placeholder {
+      height: 200px;
+    }
+    .about-photo img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+    .highlights {
+      display: flex;
+      gap: 2rem;
+      margin-top: 2rem;
+      flex-wrap: wrap;
+    }
+    .highlight {
+      border-left: 3px solid var(--accent);
+      padding-left: 1rem;
+    }
+    .highlight .label {
+      color: var(--text-muted);
+      display: block;
+      margin-bottom: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    @media (max-width: 768px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .about-photo {
+        margin: 0 auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="nav-brand">Galvanize Designs</a>
+    <ul class="nav-links">
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <div class="container section">
+      <h2 style="margin-bottom:2.5rem">About Me</h2>
+      <div class="about-grid">
+        <div class="about-photo">
+          <!-- Replace with: <img src="images/profile.jpg" alt="Profile photo of [Your Name]"> -->
+          <div class="img-placeholder" style="height:200px;border-radius:50%"></div>
+        </div>
+        <div class="about-text">
+          <p style="margin-bottom:1rem">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+          <p>
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+            fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+          </p>
+          <div class="highlights">
+            <div class="highlight">
+              <span class="label">Experience</span>
+              <strong>X+ Years</strong>
+            </div>
+            <div class="highlight">
+              <span class="label">Philosophy</span>
+              <strong>Design with intent</strong>
+            </div>
+            <div class="highlight">
+              <span class="label">Interests</span>
+              <strong>Typography, Color, Motion</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Galvanize Designs. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
