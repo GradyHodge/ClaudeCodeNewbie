@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GalvanizeDesigns — AI-Powered Web & Software</title>
+<meta name="description" content="Gray Hodge builds AI-powered platforms, tools, and applications that replace expensive enterprise software at a fraction of the cost.">
+<meta property="og:title" content="GalvanizeDesigns — AI-Powered Web & Software">
+<meta property="og:description" content="Replacing $1,500/month enterprise tools with $15/month AI-powered alternatives.">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --navy: #060d1a;
+    --navy-mid: #0a0f1e;
+    --navy-card: #0f1829;
+    --navy-border: #1e293b;
+    --slate-dim: #334155;
+    --slate-mid: #475569;
+    --slate: #64748b;
+    --slate-light: #94a3b8;
+    --text-muted: #cbd5e1;
+    --text: #f1f5f9;
+    --orange: #f97316;
+    --orange-dark: #ea580c;
+    --green: #10b981;
+    --purple: #8b5cf6;
+    --blue: #3b82f6;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--navy);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(6, 13, 26, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--navy-border);
+    padding: 0 32px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  .nav-logo {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+    border-radius: 9px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+  }
+
+  .nav-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.3px;
+  }
+
+  .nav-name span { color: var(--orange); }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--slate);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--text); }
+
+  .nav-cta {
+    background: var(--orange);
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600 !important;
+  }
+
+  .nav-cta:hover { background: var(--orange-dark) !important; color: white !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 24px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; left: 50%;
+    transform: translateX(-50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(249,115,22,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(249,115,22,0.1);
+    border: 1px solid rgba(249,115,22,0.25);
+    border-radius: 100px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--orange);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+
+  .hero-badge::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--orange);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 72px);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero h1 .accent { color: var(--orange); }
+
+  .hero-sub {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: var(--slate-light);
+    max-width: 560px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+    color: white;
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(249,115,22,0.35);
+    transition: transform 0.2s, box-shadow 0.2s;
+    letter-spacing: 0.02em;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(249,115,22,0.45);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--text-muted);
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    border: 1px solid var(--navy-border);
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--slate-mid);
+    color: var(--text);
+  }
+
+  /* ── STATS ── */
+  .stats {
+    border-top: 1px solid var(--navy-border);
+    border-bottom: 1px solid var(--navy-border);
+    background: var(--navy-mid);
+    padding: 48px 24px;
+  }
+
+  .stats-grid {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 40px;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--orange);
+    letter-spacing: -1.5px;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .stat-label {
+    font-size: 13px;
+    color: var(--slate);
+    font-weight: 500;
+  }
+
+  /* ── SECTIONS ── */
+  section {
+    padding: 100px 24px;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--slate-mid);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .section-eyebrow.orange { color: var(--orange); }
+
+  .section-title {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .section-subtitle {
+    font-size: 16px;
+    color: var(--slate-light);
+    max-width: 560px;
+    line-height: 1.7;
+  }
+
+  /* ── FEATURED PROJECT ── */
+  .featured {
+    background: var(--navy-mid);
+  }
+
+  .featured-card {
+    background: linear-gradient(135deg, #0f1a2e, var(--navy-card));
+    border: 1px solid var(--navy-border);
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 56px;
+    position: relative;
+  }
+
+  .featured-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(to right, var(--orange), var(--orange-dark));
+  }
+
+  .featured-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+
+  @media (max-width: 768px) {
+    .featured-inner { grid-template-columns: 1fr; }
+    .featured-visual { display: none; }
+  }
+
+  .featured-content {
+    padding: 56px 48px;
+  }
+
+  .project-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(249,115,22,0.12);
+    border: 1px solid rgba(249,115,22,0.25);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--orange);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .featured-title {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .featured-title span { color: var(--orange); }
+
+  .featured-desc {
+    font-size: 15px;
+    color: var(--slate-light);
+    line-height: 1.75;
+    margin-bottom: 28px;
+  }
+
+  .featured-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .fstat {
+    background: rgba(249,115,22,0.06);
+    border: 1px solid rgba(249,115,22,0.15);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+
+  .fstat-val {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--orange);
+    letter-spacing: -0.5px;
+  }
+
+  .fstat-lbl {
+    font-size: 11px;
+    color: var(--slate);
+    margin-top: 2px;
+  }
+
+  .tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 32px;
+  }
+
+  .tech-tag {
+    background: var(--navy-border);
+    color: var(--slate-light);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+
+  .featured-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .featured-visual {
+    background: linear-gradient(135deg, #0d1525, #0a1020);
+    border-left: 1px solid var(--navy-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .featured-visual::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 300px; height: 300px;
+    background: radial-gradient(circle, rgba(249,115,22,0.07) 0%, transparent 70%);
+  }
+
+  .app-mockup {
+    width: 100%;
+    max-width: 340px;
+    background: #060d1a;
+    border-radius: 12px;
+    border: 1px solid var(--navy-border);
+    overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.6);
+  }
+
+  .mockup-bar {
+    background: #0a0f1e;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--navy-border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mockup-dots {
+    display: flex;
+    gap: 5px;
+  }
+
+  .mockup-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+  }
+
+  .mockup-dot:nth-child(1) { background: #ef4444; }
+  .mockup-dot:nth-child(2) { background: #f59e0b; }
+  .mockup-dot:nth-child(3) { background: #22c55e; }
+
+  .mockup-url {
+    flex: 1;
+    background: var(--navy-border);
+    border-radius: 4px;
+    padding: 3px 10px;
+    font-size: 11px;
+    color: var(--slate);
+  }
+
+  .mockup-body {
+    padding: 20px;
+  }
+
+  .mockup-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+
+  .mockup-label {
+    font-size: 11px;
+    color: var(--slate);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .score-badge {
+    background: rgba(16,185,129,0.15);
+    border: 1px solid rgba(16,185,129,0.3);
+    color: #34d399;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+
+  .bid-badge {
+    background: rgba(249,115,22,0.15);
+    border: 1px solid rgba(249,115,22,0.3);
+    color: var(--orange);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+
+  .mockup-opp {
+    background: var(--navy-mid);
+    border: 1px solid var(--navy-border);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+  }
+
+  .mockup-opp-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+    line-height: 1.4;
+  }
+
+  .mockup-opp-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .mockup-agency {
+    font-size: 10px;
+    color: var(--slate);
+  }
+
+  .mockup-amount {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--orange);
+  }
+
+  /* ── PROJECT GRID ── */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    margin-top: 56px;
+  }
+
+  .project-card {
+    background: var(--navy-card);
+    border: 1px solid var(--navy-border);
+    border-radius: 16px;
+    padding: 32px;
+    transition: border-color 0.2s, transform 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .project-card:hover {
+    border-color: var(--slate-mid);
+    transform: translateY(-3px);
+  }
+
+  .project-icon {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .project-icon.green { background: rgba(16,185,129,0.1); border: 1px solid rgba(16,185,129,0.2); }
+  .project-icon.purple { background: rgba(139,92,246,0.1); border: 1px solid rgba(139,92,246,0.2); }
+  .project-icon.blue { background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2); }
+
+  .project-card-title {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: -0.3px;
+  }
+
+  .project-card-desc {
+    font-size: 14px;
+    color: var(--slate);
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+
+  .project-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 24px;
+  }
+
+  .project-card-tag {
+    background: var(--navy-border);
+    color: var(--slate-light);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 5px;
+  }
+
+  .project-card-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .project-card-status::before {
+    content: '';
+    width: 5px; height: 5px;
+    background: var(--green);
+    border-radius: 50%;
+  }
+
+  .status-building { color: var(--orange); }
+  .status-building::before { background: var(--orange); }
+  .status-planned { color: var(--slate); }
+  .status-planned::before { background: var(--slate); }
+
+  /* ── SERVICES ── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 56px;
+  }
+
+  .service-card {
+    background: var(--navy-mid);
+    border: 1px solid var(--navy-border);
+    border-radius: 14px;
+    padding: 28px;
+  }
+
+  .service-number {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--orange);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .service-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+  }
+
+  .service-desc {
+    font-size: 14px;
+    color: var(--slate);
+    line-height: 1.65;
+  }
+
+  /* ── PHILOSOPHY ── */
+  .philosophy {
+    background: var(--navy-mid);
+    border-top: 1px solid var(--navy-border);
+    border-bottom: 1px solid var(--navy-border);
+  }
+
+  .philosophy-quote {
+    font-size: clamp(22px, 4vw, 36px);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    line-height: 1.3;
+    color: var(--text);
+    max-width: 760px;
+    margin: 0 auto 24px;
+    text-align: center;
+  }
+
+  .philosophy-quote em {
+    color: var(--orange);
+    font-style: normal;
+  }
+
+  .philosophy-attr {
+    text-align: center;
+    font-size: 14px;
+    color: var(--slate);
+  }
+
+  /* ── CONTACT ── */
+  .contact-card {
+    background: linear-gradient(135deg, #0f1a2e, var(--navy-card));
+    border: 1px solid var(--navy-border);
+    border-radius: 20px;
+    padding: 64px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    margin-top: 56px;
+  }
+
+  .contact-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(to right, transparent, var(--orange), transparent);
+  }
+
+  .contact-card h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+
+  .contact-card p {
+    font-size: 16px;
+    color: var(--slate-light);
+    max-width: 480px;
+    margin: 0 auto 36px;
+    line-height: 1.65;
+  }
+
+  .contact-links {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    border-top: 1px solid var(--navy-border);
+    padding: 40px 24px;
+    text-align: center;
+  }
+
+  .footer-brand {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--orange);
+    margin-bottom: 8px;
+  }
+
+  .footer-copy {
+    font-size: 13px;
+    color: var(--slate-dim);
+  }
+
+  /* ── UTILITY ── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--navy-border), transparent);
+    margin: 0 24px;
+  }
+
+  @media (max-width: 640px) {
+    .nav-links { display: none; }
+    .featured-content { padding: 36px 28px; }
+    .contact-card { padding: 40px 28px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <div class="nav-logo">&#9649;</div>
+    <span class="nav-name">Galvanize<span>Designs</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-badge">Available for Projects</div>
+    <h1>
+      I build <span class="accent">AI-powered</span><br>
+      software that wins.
+    </h1>
+    <p class="hero-sub">
+      Enterprise-grade platforms at startup prices. I replace $1,500/month software with custom AI tools that cost $15/month — and work better.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">See My Work &rarr;</a>
+      <a href="#contact" class="btn-secondary">Work With Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stats-grid">
+    <div>
+      <div class="stat-number">100&times;</div>
+      <div class="stat-label">Cost reduction vs enterprise tools</div>
+    </div>
+    <div>
+      <div class="stat-number">~15s</div>
+      <div class="stat-label">AI proposal generation time</div>
+    </div>
+    <div>
+      <div class="stat-number">200+</div>
+      <div class="stat-label">Live contracts surfaced per NAICS search</div>
+    </div>
+    <div>
+      <div class="stat-number">6</div>
+      <div class="stat-label">Dimensions of AI scoring per opportunity</div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED PROJECT -->
+<section class="featured" id="projects">
+  <div class="container">
+    <p class="section-eyebrow orange">Featured Project</p>
+    <h2 class="section-title">The platform I&rsquo;m most proud of.</h2>
+    <p class="section-subtitle">Built in 6 sprints. Replaces $18,000/year enterprise GovCon software with a $15/month AI-powered alternative.</p>
+
+    <div class="featured-card">
+      <div class="featured-inner">
+
+        <!-- LEFT: CONTENT -->
+        <div class="featured-content">
+          <div class="project-tag">&#128269; GovTech &middot; AI &middot; Federal Contracting</div>
+          <h3 class="featured-title">GovOpps <span>AI Recon</span></h3>
+          <p class="featured-desc">
+            An AI-powered federal contract intelligence platform that finds the right government contracts, scores them against your company&rsquo;s capabilities, generates proposal drafts, and identifies teaming partners — all for under $15/month. GovWin IQ charges $1,500/month for less.
+          </p>
+
+          <div class="featured-stats">
+            <div class="fstat">
+              <div class="fstat-val">$15</div>
+              <div class="fstat-lbl">per month vs $1,500 competitors</div>
+            </div>
+            <div class="fstat">
+              <div class="fstat-val">1,750</div>
+              <div class="fstat-lbl">words generated in 15 seconds</div>
+            </div>
+            <div class="fstat">
+              <div class="fstat-val">6</div>
+              <div class="fstat-lbl">AI scoring dimensions</div>
+            </div>
+            <div class="fstat">
+              <div class="fstat-val">SAM.gov</div>
+              <div class="fstat-lbl">live data, refreshed on demand</div>
+            </div>
+          </div>
+
+          <div class="tech-tags">
+            <span class="tech-tag">Next.js 15</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Supabase</span>
+            <span class="tech-tag">Claude AI</span>
+            <span class="tech-tag">SAM.gov API</span>
+            <span class="tech-tag">USASpending.gov</span>
+            <span class="tech-tag">Cloudflare Pages</span>
+          </div>
+
+          <div class="featured-links">
+            <a href="https://govopps-ai-recon.pages.dev" class="btn-primary" target="_blank" rel="noopener">View Live App &rarr;</a>
+            <a href="https://github.com/GradyHodge/recon-ai/raw/main/docs/TUTORIAL.html" class="btn-secondary" target="_blank" rel="noopener">&#128229; Download Tutorial</a>
+          </div>
+        </div>
+
+        <!-- RIGHT: VISUAL MOCKUP -->
+        <div class="featured-visual">
+          <div class="app-mockup">
+            <div class="mockup-bar">
+              <div class="mockup-dots">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+              </div>
+              <div class="mockup-url">govopps-ai-recon.pages.dev</div>
+            </div>
+            <div class="mockup-body">
+              <div class="mockup-row">
+                <span class="mockup-label">Opportunities</span>
+                <span class="score-badge">253 Live</span>
+              </div>
+
+              <div class="mockup-opp">
+                <div class="mockup-opp-title">Cybersecurity Services — Zero Trust Architecture Implementation</div>
+                <div class="mockup-opp-meta">
+                  <span class="mockup-agency">Dept. of Defense</span>
+                  <span class="mockup-amount">$4.2M</span>
+                </div>
+              </div>
+
+              <div class="mockup-opp">
+                <div class="mockup-opp-title">Cloud Infrastructure Modernization — AWS GovCloud</div>
+                <div class="mockup-opp-meta">
+                  <span class="mockup-agency">DISA</span>
+                  <span class="mockup-amount">$2.8M</span>
+                </div>
+              </div>
+
+              <div class="mockup-opp">
+                <div class="mockup-opp-title">IT Support Services IDIQ — Multiple Award</div>
+                <div class="mockup-opp-meta">
+                  <span class="mockup-agency">GSA</span>
+                  <span class="mockup-amount">$890K</span>
+                </div>
+              </div>
+
+              <div class="mockup-row" style="margin-top:16px;margin-bottom:0;">
+                <span class="mockup-label">AI Score</span>
+                <div style="display:flex;gap:8px;">
+                  <span class="score-badge">87 / 100</span>
+                  <span class="bid-badge">BID</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MORE PROJECTS -->
+<section style="background: var(--navy);">
+  <div class="container">
+    <p class="section-eyebrow">More Work</p>
+    <h2 class="section-title">Other projects in the pipeline.</h2>
+    <p class="section-subtitle">Each one solves a real problem with AI. Fewer subscription fees, more output.</p>
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-icon green">&#128196;</div>
+        <h3 class="project-card-title">Journal Digitization Pipeline</h3>
+        <p class="project-card-desc">Automated n8n workflow that ingests handwritten journal photos from Google Drive, extracts text via Gemini Vision AI, and archives entries to Notion + GitHub with a living portfolio slideshow.</p>
+        <div class="project-card-tags">
+          <span class="project-card-tag">n8n</span>
+          <span class="project-card-tag">Gemini AI</span>
+          <span class="project-card-tag">Google Drive</span>
+          <span class="project-card-tag">Notion API</span>
+        </div>
+        <span class="project-card-status status-building">In Progress</span>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon purple">&#129302;</div>
+        <h3 class="project-card-title">Personal AI Infrastructure (PAI)</h3>
+        <p class="project-card-desc">A fully personalized AI operating system built on Claude Code — custom memory, voice notifications, hooks, skills, and agents that compound intelligence across every session.</p>
+        <div class="project-card-tags">
+          <span class="project-card-tag">TypeScript</span>
+          <span class="project-card-tag">Claude API</span>
+          <span class="project-card-tag">ElevenLabs</span>
+          <span class="project-card-tag">Playwright</span>
+        </div>
+        <span class="project-card-status">Live</span>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon blue">&#128640;</div>
+        <h3 class="project-card-title">AI Proposal Writer (Next)</h3>
+        <p class="project-card-desc">Standalone tool for government contractors to paste an SOW, select their certifications, and receive a full 5-section technical proposal in under 60 seconds. SAM.gov + Claude pipeline.</p>
+        <div class="project-card-tags">
+          <span class="project-card-tag">Next.js</span>
+          <span class="project-card-tag">Claude AI</span>
+          <span class="project-card-tag">SAM.gov</span>
+          <span class="project-card-tag">Stripe</span>
+        </div>
+        <span class="project-card-status status-planned">Planned</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- DIVIDER -->
+<div class="divider"></div>
+
+<!-- PHILOSOPHY -->
+<section class="philosophy">
+  <div class="container">
+    <p class="philosophy-quote">
+      &ldquo;The best software <em>replaces</em> an expense. It doesn&rsquo;t add one.&rdquo;
+    </p>
+    <p class="philosophy-attr">Gray Hodge &mdash; GalvanizeDesigns</p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background: var(--navy);">
+  <div class="container">
+    <p class="section-eyebrow">Services</p>
+    <h2 class="section-title">What I build.</h2>
+    <p class="section-subtitle">Every engagement starts with your problem. We end with a working product that costs less than your current solution.</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-number">01</div>
+        <h3 class="service-title">AI-Powered Platforms</h3>
+        <p class="service-desc">Full-stack web apps with Claude, Gemini, or GPT-4 integrated directly into the product — not bolted on. Scoring, generation, classification, extraction.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">02</div>
+        <h3 class="service-title">Workflow Automation</h3>
+        <p class="service-desc">n8n and custom pipelines that replace manual work. Document ingestion, data enrichment, API orchestration, and multi-service integrations that run while you sleep.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <h3 class="service-title">SaaS Product Development</h3>
+        <p class="service-desc">From idea to launched product. Multi-tenant auth, Stripe billing, Supabase backend, Cloudflare edge delivery. Ship in weeks, not quarters.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">04</div>
+        <h3 class="service-title">Enterprise Replacement Tools</h3>
+        <p class="service-desc">Your team pays $X,000/month for a tool. I build a custom version for your exact workflow at 1/100th the cost. GovWin → GovOpps is the proof of concept.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background: var(--navy-mid); border-top: 1px solid var(--navy-border);">
+  <div class="container">
+    <p class="section-eyebrow orange" style="text-align:center;">Let&rsquo;s Build</p>
+    <div class="contact-card">
+      <h2>Have a problem worth solving?</h2>
+      <p>I take on a limited number of projects. If you have a real problem — a tool that costs too much, a process that takes too long, an idea worth building — let&rsquo;s talk.</p>
+      <div class="contact-links">
+        <a href="mailto:gradywhodge@gmail.com" class="btn-primary">Email Me &rarr;</a>
+        <a href="https://github.com/GradyHodge" class="btn-secondary" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">GalvanizeDesigns.com</div>
+  <p class="footer-copy">Built by Gray Hodge &mdash; AI-powered software that wins.</p>
+</footer>
+
+</body>
+</html>
