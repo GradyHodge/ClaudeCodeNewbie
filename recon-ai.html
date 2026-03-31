@@ -25,7 +25,6 @@
     --green: #10b981;
     --purple: #8b5cf6;
     --blue: #3b82f6;
-    --amber: #f59e0b;
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -90,7 +89,7 @@
   .nav-links a:hover { color: var(--text); background: rgba(255,255,255,0.05); }
   .nav-cta {
     background: var(--orange) !important;
-    color: var(--navy) !important;
+    color: white !important;
     font-weight: 700 !important;
     border-radius: 8px;
   }
@@ -109,16 +108,17 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    background: var(--orange);
-    color: var(--navy);
+    background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+    color: white;
     font-weight: 700;
     font-size: 15px;
     padding: 12px 24px;
     border-radius: 10px;
     text-decoration: none;
-    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
+    transition: opacity 0.2s, transform 0.15s;
   }
-  .btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
+  .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
   .btn-secondary {
     display: inline-flex;
     align-items: center;
@@ -376,7 +376,7 @@
     padding: 40px 32px;
     text-align: center;
   }
-  .footer-brand { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+  .footer-brand { font-size: 16px; font-weight: 700; color: var(--orange); margin-bottom: 8px; }
   .footer-copy { font-size: 13px; color: var(--slate); }
 
   /* ── RESPONSIVE ── */
@@ -486,7 +486,7 @@
         <span class="arch-layer-arrow">②</span>
         <div>
           <div class="arch-layer-name">Next.js 15 App Router (Cloudflare Pages)</div>
-          <div class="arch-layer-desc">Static-export Next.js app served from Cloudflare's global edge network. App Router handles server components, client interactivity, and API routes. Zero cold starts.</div>
+          <div class="arch-layer-desc">Static-export Next.js app served from Cloudflare's global edge network. Client-side Supabase calls handle data fetching — no server runtime required. Near-zero latency globally via Cloudflare's edge CDN.</div>
         </div>
       </div>
       <div class="arch-layer">
@@ -507,7 +507,7 @@
         <span class="arch-layer-arrow">⑤</span>
         <div>
           <div class="arch-layer-name">User Dashboard — Filtered, Scored, Actionable</div>
-          <div class="arch-layer-desc">Users see only opportunities relevant to their company profile. Sortable by AI score, value, deadline, and agency. One-click to view full scoring breakdown or begin a proposal draft.</div>
+          <div class="arch-layer-desc">Users see only opportunities relevant to their company profile. Sortable by AI score, value, deadline, and agency. One-click to view full scoring breakdown or save an opportunity for follow-up.</div>
         </div>
       </div>
     </div>
@@ -631,7 +631,7 @@
     <p class="section-body">The platform is live and being used. Here's what's on the roadmap:</p>
 
     <ul class="next-list">
-      <li>Fix remaining IDOR vulnerabilities before onboarding second beta user</li>
+      <li>Expand beta program — resolved Sprint 5 IDOR vulnerabilities, onboarding second beta user</li>
       <li>Sprint 7: AI Proposal Writer — paste SOW, get full 5-section proposal in 60 seconds</li>
       <li>Pricing page and paid tier (target: $15/mo individual, $49/mo team)</li>
       <li>Open beta Q2 2026</li>
